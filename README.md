@@ -30,37 +30,37 @@
 
 | Blender | C++ | DevOps |
 | :---: | :---: | :---: |
-| ![Blender](blender/ornek1.png) | ![C++](cpp/ornek1.png) | ![DevOps](devops/ornek1.png) |
+| ![Blender](thumbnails/blender/ornek1.jpg) | ![C++](thumbnails/cpp/ornek1.jpg) | ![DevOps](thumbnails/devops/ornek1.jpg) |
 | [View All / Tümünü Gör](pages/blender.md) | [View All / Tümünü Gör](pages/cpp.md) | [View All / Tümünü Gör](pages/devops.md) |
 
 | Eat Sleep Code | Flutter | Game Dev |
 | :---: | :---: | :---: |
-| ![Eat Sleep Code](eat%20sleep%20code/ornek1.png) | ![Flutter](flutter/ornek1.png) | ![Game Dev](game%20dev/ornek1.png) |
+| ![Eat Sleep Code](thumbnails/eat%20sleep%20code/ornek1.jpg) | ![Flutter](thumbnails/flutter/ornek1.jpg) | ![Game Dev](thumbnails/game%20dev/ornek1.jpg) |
 | [View All / Tümünü Gör](pages/eat-sleep-code.md) | [View All / Tümünü Gör](pages/flutter.md) | [View All / Tümünü Gör](pages/game-dev.md) |
 
 | Go (Golang) | HTML & CSS | Java |
 | :---: | :---: | :---: |
-| ![Go](go/ornek1.png) | ![HTML CSS](html%20css/ornek1.png) | ![Java](java/ornek1.png) |
+| ![Go](thumbnails/go/ornek1.jpg) | ![HTML CSS](thumbnails/html%20css/ornek1.jpg) | ![Java](thumbnails/java/ornek1.jpg) |
 | [View All / Tümünü Gör](pages/go.md) | [View All / Tümünü Gör](pages/html-css.md) | [View All / Tümünü Gör](pages/java.md) |
 
 | JavaScript & TypeScript | Kanban | Kotlin |
 | :---: | :---: | :---: |
-| ![JS TS](javascript%20typescript/ornek1.png) | ![Kanban](kanban/ornek1.png) | ![Kotlin](kotlin/ornek1.png) |
+| ![JS TS](thumbnails/javascript%20typescript/ornek1.jpg) | ![Kanban](thumbnails/kanban/ornek1.jpg) | ![Kotlin](thumbnails/kotlin/ornek1.jpg) |
 | [View All / Tümünü Gör](pages/javascript-typescript.md) | [View All / Tümünü Gör](pages/kanban.md) | [View All / Tümünü Gör](pages/kotlin.md) |
 
 | .NET | PHP | Python |
 | :---: | :---: | :---: |
-| ![.NET](net/ornek1.png) | ![PHP](php/ornek1.png) | ![Python](python/ornek1.png) |
+| ![.NET](thumbnails/net/ornek1.jpg) | ![PHP](thumbnails/php/ornek1.jpg) | ![Python](thumbnails/python/ornek1.jpg) |
 | [View All / Tümünü Gör](pages/net.md) | [View All / Tümünü Gör](pages/php.md) | [View All / Tümünü Gör](pages/python.md) |
 
 | Ruby | Rust | SQL |
 | :---: | :---: | :---: |
-| ![Ruby](ruby/ornek1.png) | ![Rust](rust/ornek1.png) | ![SQL](sql/ornek1.png) |
+| ![Ruby](thumbnails/ruby/ornek1.jpg) | ![Rust](thumbnails/rust/ornek1.jpg) | ![SQL](thumbnails/sql/ornek1.jpg) |
 | [View All / Tümünü Gör](pages/ruby.md) | [View All / Tümünü Gör](pages/rust.md) | [View All / Tümünü Gör](pages/sql.md) |
 
 | Unix / Linux | Swift |
 | :---: | :---: |
-| ![Unix Linux](unix%20linux/ornek1.png) | ![Swift](swift/ornek1.png) |
+| ![Unix Linux](thumbnails/unix%20linux/ornek1.jpg) | ![Swift](thumbnails/swift/ornek1.jpg) |
 | [View All / Tümünü Gör](pages/unix-linux.md) | [View All / Tümünü Gör](pages/swift.md) |
 
 ---
