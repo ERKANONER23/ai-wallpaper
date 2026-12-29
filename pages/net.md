@@ -6,6 +6,6 @@
 
 | Preview 1 |
 | :---: |
-| ![Wallpaper 1](../net/ornek1.png) |
-| [Download / İndir](../net/ornek1.png) |
+| [![Wallpaper 1](../thumbnails/net/ornek1.jpg)](../net/ornek1.png) |
+| [Download Full Size / Tam Boyut İndir](../net/ornek1.png) |
 

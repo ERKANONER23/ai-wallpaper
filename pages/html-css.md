@@ -6,6 +6,6 @@
 
 | Preview 1 | Preview 2 |
 | :---: | :---: |
-| ![Wallpaper 1](../html%20css/2026-12-22%2021-10-10.png) | ![Wallpaper 2](../html%20css/ornek1.png) |
-| [Download / İndir](../html%20css/2026-12-22%2021-10-10.png) | [Download / İndir](../html%20css/ornek1.png) |
+| [![Wallpaper 1](../thumbnails/html%20css/2026-12-22%2021-10-10.jpg)](../html%20css/2026-12-22%2021-10-10.png) | [![Wallpaper 2](../thumbnails/html%20css/ornek1.jpg)](../html%20css/ornek1.png) |
+| [Download Full Size / Tam Boyut İndir](../html%20css/2026-12-22%2021-10-10.png) | [Download Full Size / Tam Boyut İndir](../html%20css/ornek1.png) |
 
